@@ -1,0 +1,1 @@
+Build entry 2 for Corgi Astronaut Slurping Ramen in Zero Gravity: extreme close-up cross-eyed corgi in a tiny spacesuit slurping one noodle, fogged visor with a heart-shaped clear patch, floating ramen cup and toppings, round Earth window behind its head. PNG in repo read via __file__, stdlib only.
